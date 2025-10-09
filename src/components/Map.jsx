@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import PaymentButton from "./PaymentButton";
 
 function Map() {
   const mapRef = useRef(null);
@@ -45,6 +46,7 @@ function Map() {
         ref={mapRef}
         style={{ width: "400px", height: "400px", border: "2px solid blue" }}
       />
+      <PaymentButton/>
 
     </>
   );
