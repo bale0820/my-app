@@ -1,7 +1,10 @@
 import { useEffect, useRef } from "react";
-import PaymentButton from "./PaymentButton";
+import PaymentButton from "./PaymentButton.jsx";
+import Weather from "./Weather";
+import UploadForm from "./UploadForm";
+import VisionSearchPage from "./VisionSearchPage.jsx";
 
-function Map() {
+export default function Map() {
   const mapRef = useRef(null);
 
   useEffect(() => {
@@ -47,9 +50,12 @@ function Map() {
         style={{ width: "400px", height: "400px", border: "2px solid blue" }}
       />
       <PaymentButton/>
+      <VisionSearchPage />
+      <UploadForm />
+
+      
 
     </>
   );
 }
 
-export default Map;

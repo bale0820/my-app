@@ -1,7 +1,5 @@
-import logo from './logo.svg';
 import './App.css';
 import Map from "./components/Map.jsx";
-import Map1 from "./components/Map.jsx";
 import { useEffect } from 'react';
 import KakaoLoginButton from './components/KakaoLoginButton.jsx';
 import { KakaoLogoutButton } from './components/KakaoLogoutButton.jsx';
@@ -22,7 +20,7 @@ function App() {
 
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Map1 />} />
+        <Route path="/" element={<Map />} />
         <Route path="/login" element={<KakaoLoginButton />} />
           <Route path="/logout" element={<KakaoLogoutButton/>} />
          <Route path="/oauth/callback/kakao" element={<KakaoCallback />} />
